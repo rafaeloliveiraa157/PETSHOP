@@ -1,0 +1,50 @@
+﻿<?php session_start(); if (!isset($_SESSION["usuario"])) { header("Location: login.html"); exit; } ?>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cadastrar pet | Bicho Bom</title>
+    <link rel="stylesheet" href="style.css?v=10" />
+  </head>
+  <body>
+    <main class="container pagina-formulario">
+      <header class="topo">
+        <img src="logo.png" alt="" />
+        <h1>Novo pet</h1>
+      </header>
+      <section class="formulario">
+        <form
+          action="cadastrar_pet.php"
+          method="post"
+          enctype="multipart/form-data"
+        >
+          <label>Nome do pet</label><input name="nome" required /><label
+            >Dono</label
+          ><input name="dono" required /><label>Espécie</label
+          ><select name="especie" required>
+            <option value="">Selecione</option>
+            <option>Cachorro</option>
+            <option>Gato</option>
+            <option>Ave</option>
+            <option>Roedor</option>
+            <option>Outro</option></select
+          ><label>Raça</label><input name="raca" required /><label>Sexo</label
+          ><select name="sexo" required>
+            <option value="">Selecione</option>
+            <option>Macho</option>
+            <option>Fêmea</option></select
+          ><label>Idade (anos)</label
+          ><input type="number" name="idade" min="0" required /><label
+            >Foto (JPG, PNG, WEBP ou GIF; até 2 MB)</label
+          ><input
+            type="file"
+            name="foto"
+            accept=".jpg,.jpeg,.png,.webp,.gif,image/jpeg,image/png,image/webp,image/gif"
+          /><button>Cadastrar pet</button>
+        </form>
+        <a href="index.php">Voltar ao painel</a>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,269 @@
+﻿/* Tema escuro inspirado no Estoque Fácil */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 20px;
+  background: #252a34;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+.container {
+  width: 100%;
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 24px;
+  background: #303642;
+  border: 1px solid #343a49;
+  border-radius: 10px;
+}
+.container.pagina-formulario,
+.container.pagina-menu {
+  max-width: 480px;
+}
+.topo {
+  display: block;
+  margin: -24px -24px 22px;
+  padding: 20px;
+  background: #252a34;
+  border-bottom: 4px solid #39ff88;
+  border-radius: 9px 9px 0 0;
+  color: #ffffff;
+  text-align: center;
+}
+.topo img {
+  display: block;
+  width: 105px;
+  height: 110px;
+  margin: 0 auto 10px;
+  padding: 4px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 50%;
+}
+h1 {
+  margin: 8px 0;
+  color: #39ff88;
+  text-align: center;
+}
+h2 {
+  margin: 18px 0 12px;
+  color: #39ff88;
+}
+.topo h1,
+.topo h2 {
+  color: #39ff88;
+}
+p {
+  line-height: 1.6;
+}
+.subtitulo {
+  color: #aaaaaa;
+  text-align: center;
+}
+.formulario,
+.painel,
+.sobre {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.formulario h2 {
+  text-align: center;
+}
+label {
+  display: block;
+  margin: 14px 0 5px;
+  font-weight: bold;
+}
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background: #252a34;
+  border: 1px solid #444a58;
+  border-radius: 5px;
+  color: #ffffff;
+  font: inherit;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #39ff8844;
+  border-color: #39ff88;
+}
+button,
+a.botao {
+  display: block;
+  width: 100%;
+  margin: 14px 0 0;
+  padding: 11px 14px;
+  background: #39ff88;
+  border: 0;
+  border-radius: 6px;
+  color: #10121a;
+  font:
+    bold 16px Arial,
+    sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+a.botao:hover {
+  background: #20d96d;
+}
+.menu {
+  display: block;
+}
+.menu a.botao {
+  margin: 10px 0;
+}
+.menu a.sair {
+  background: #39ff88;
+  color: #10121a;
+}
+.menu a.sair:hover {
+  background: #20d96d;
+}
+.busca {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+.busca input {
+  flex: 1;
+}
+.busca button {
+  width: auto;
+  margin: 0;
+}
+.tabela-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+th,
+td {
+  padding: 10px 8px;
+  border: 1px solid #343a49;
+  text-align: left;
+}
+th {
+  background: #202631;
+  color: #39ff88;
+}
+tbody tr:nth-child(even) {
+  background: #171a23;
+}
+.acao {
+  color: #39ff88;
+  text-decoration: underline;
+  margin-right: 10px;
+}
+.acao.excluir {
+  color: #39ff88;
+}
+.foto-pet {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.destaque {
+  margin: 16px 0;
+  padding: 14px;
+  background: #202631;
+  border-left: 4px solid #39ff88;
+}
+.cards-info {
+  display: flex;
+  gap: 18px;
+}
+.cards-info .card {
+  flex: 1;
+}
+.contato {
+  margin-top: 20px;
+  padding: 14px;
+  background: #202631;
+  border-radius: 6px;
+}
+.rodape {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #343a49;
+  color: #aaaaaa;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+  .container {
+    margin: 10px auto;
+    padding: 18px;
+  }
+  .topo {
+    margin: -18px -18px 18px;
+  }
+  .cards-info {
+    display: block;
+  }
+  .busca {
+    display: block;
+  }
+  .busca button {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+/* Nome Bicho Bom com fonte mais encorpada */
+.topo h1 {
+  font-family: "Arial Black", Impact, Arial, sans-serif;
+  font-size: 2.45rem;
+  font-weight: 900;
+  letter-spacing: 0.035em;
+  text-shadow: 0 2px 7px #39ff8870;
+}
+.topo h1 small {
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: normal;
+  letter-spacing: 0;
+  text-shadow: none;
+}
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 1.9rem;
+  }
+}
+
+/* Lettering compacto inspirado em graffiti */
+.topo h1 {
+  font-family:
+    Impact, Haettenschweiler, "Arial Narrow Bold", fantasy, sans-serif;
+  font-size: 2.55rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.055em;
+  transform: rotate(-1deg);
+  text-shadow:
+    2px 2px 0 #147a43,
+    3px 4px 0 #080b10;
+}
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 2rem;
+  }
+}
